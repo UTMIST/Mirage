@@ -10,6 +10,7 @@ build/
 .venv/
 venv/
 env/
+nuscenes-env/*
 
 # ML artifacts
 outputs/*
